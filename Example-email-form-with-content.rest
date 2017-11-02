@@ -31,9 +31,7 @@ Template:
 
    {% load wagtailcore_tags %}
    <h2>{{ value.form.name }}</h2>
-   {% if value.form.content %}
-      <div class="form-content">{{ value.form.content|richtext }}</div>
-   {% endif %}
+   <div class="form-content">{{ value.form.content|richtext }}</div>
    <form action="{{ value.form_action }}" method="post" novalidate>
        {% csrf_token %}
        {% for hidden in form.hidden_fields %}{{ hidden }}{% endfor %}
