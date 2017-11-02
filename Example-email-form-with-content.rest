@@ -6,7 +6,7 @@ Model:
 
    from wagtail.wagtailadmin.edit_handlers import TabbedInterface, ObjectList, FieldPanel
    from wagtail.wagtailcore.fields import RichTextField
-   from wagtailstreamforms.models import AbstractEmailForm, BaseForm
+   from wagtailstreamforms.models import AbstractEmailForm
 
 
    class EmailFormWithContent(AbstractEmailForm):
