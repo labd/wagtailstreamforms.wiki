@@ -8,6 +8,7 @@ Model:
    from wagtail.wagtailcore.fields import RichTextField
    from wagtailstreamforms.models import AbstractEmailForm, BaseForm
 
+
    class EmailFormWithContent(AbstractEmailForm):
        """ A form with content that sends and email. """
 
