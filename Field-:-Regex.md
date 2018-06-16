@@ -1,4 +1,9 @@
 ```
+from django import forms
+
+from wagtail.core import blocks
+from wagtailstreamforms.fields import BaseField, register
+
 @register('regex_validated')
 class RegexValidatedField(BaseField):
     field_class = forms.RegexField
