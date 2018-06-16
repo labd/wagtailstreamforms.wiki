@@ -19,14 +19,13 @@ def email_submission(instance, form):
     subject = 'New Form Submission : %s' % instance.title
 
     # build up the email content
-    for field in form:
-        value = field.value()
+    for field, value in form.cleaned_data.items():
         if isinstance(value, InMemoryUploadedFile):
-            count = len(form.files.getlist(field.name))
+            count = len(form.files.getlist(field))
             value = '{} file{}'.format(count, pluralize(count))
         elif isinstance(value, list):
             value = ', '.join(value)
-        content.append('{}: {}'.format(field.label, value))
+        content.append('{}: {}'.format(field, value))
     content = '\n'.join(content)
 
     # create the email message
