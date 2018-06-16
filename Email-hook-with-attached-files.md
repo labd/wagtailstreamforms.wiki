@@ -1,3 +1,5 @@
+Simple email hook that will attach any files that were submitted in the form.
+
 ```
 from django.conf import settings
 from django.core.files.uploadedfile import InMemoryUploadedFile
