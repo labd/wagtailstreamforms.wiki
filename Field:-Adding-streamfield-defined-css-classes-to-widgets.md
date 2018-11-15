@@ -1,4 +1,4 @@
-This is a bit hacky, currently without changing the core widget can be defined within the options and passed into the field like below. This will enable a css class to be set from the streamfield's block.
+This is a bit hacky, currently without changing the core widgets can be defined within the options and passed into the field like below. This will enable a css class to be set from the streamfield's block.
 
 As long as SingleLineField.widget is not set to anything it won't get overwritten in https://github.com/AccentDesign/wagtailstreamforms/blob/3-dev/wagtailstreamforms/fields.py#L70
 
